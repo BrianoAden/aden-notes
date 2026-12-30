@@ -1,3 +1,90 @@
 {
-    "cleanUrls": true
-  }
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/indexpage",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/InterviewQuestions",
+      "destination": "/Reference/Interview-Prep/InterviewQuestions",
+      "permanent": true
+    },
+    {
+      "source": "/6---Main-Notes/Algorithms",
+      "destination": "/Reference/Interview-Prep/LeetCode",
+      "permanent": true
+    },
+    {
+      "source": "/6---Main-Notes/Recursion",
+      "destination": "/Reference/Interview-Prep/LeetCode",
+      "permanent": true
+    },
+    {
+      "source": "/6---Main-Notes/LinkedLists",
+      "destination": "/Reference/Interview-Prep/LeetCode",
+      "permanent": true
+    },
+    {
+      "source": "/Interview-Prep/Algorithms",
+      "destination": "/Reference/Interview-Prep/LeetCode",
+      "permanent": true
+    },
+    {
+      "source": "/Interview-Prep/Recursion",
+      "destination": "/Reference/Interview-Prep/LeetCode",
+      "permanent": true
+    },
+    {
+      "source": "/Interview-Prep/LinkedLists",
+      "destination": "/Reference/Interview-Prep/LeetCode",
+      "permanent": true
+    },
+    {
+      "source": "/6---Main-Notes/BranchPrediction",
+      "destination": "/Reference/Computer-Architecture/BranchPrediction",
+      "permanent": true
+    },
+    {
+      "source": "/6---Main-Notes/RFD900xDocumentation",
+      "destination": "/Reference/Hardware/RFD900xDocumentation",
+      "permanent": true
+    },
+    {
+      "source": "/6---Main-Notes/MultiplePagesinWebDevelopment",
+      "destination": "/Reference/Web-Development/MultiplePagesinWebDevelopment",
+      "permanent": true
+    },
+    {
+      "source": "/6---Main-Notes/:page",
+      "destination": "/Reference/Interview-Prep/:page",
+      "permanent": true
+    },
+    {
+      "source": "/Interview-Prep",
+      "destination": "/Reference/Interview-Prep",
+      "permanent": true
+    },
+    {
+      "source": "/Interview-Prep/:page",
+      "destination": "/Reference/Interview-Prep/:page",
+      "permanent": true
+    },
+    {
+      "source": "/A2Processor/RISCV",
+      "destination": "/Reference/Computer-Architecture/RISCV",
+      "permanent": true
+    },
+    {
+      "source": "/How-To",
+      "destination": "/Reference/Web-Development",
+      "permanent": true
+    },
+    {
+      "source": "/How-To/:page",
+      "destination": "/Reference/Web-Development/:page",
+      "permanent": true
+    }
+  ]
+}

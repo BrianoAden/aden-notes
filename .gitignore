@@ -9,14 +9,11 @@ tsconfig.tsbuildinfo
 private/
 .replit
 replit.nix
-content/1\ -\ Rough Notes
-content/2\ -\ Source Material
-content/Projects
-content/Tags
-content/Indexes
-content/Templates
-content/Personal
-content/Reference/FPGA\ and\ VLSI
-content/Reference/Hardware/LED\ Multiplexing.md
-content/Interview\ Prep/FPGA_ASIC\ Interview\ Prep.md
-content/Courses/History\ 227
+
+# Obsidian vault: kept off GitHub
+Private/
+content/aden-obsidian/Main.md
+content/aden-obsidian/Indexes/
+content/aden-obsidian/Templates/
+content/aden-obsidian/Reference/FPGA and VLSI/
+content/aden-obsidian/Reference/Hardware/LED Multiplexing.md

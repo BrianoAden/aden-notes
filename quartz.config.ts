@@ -17,7 +17,15 @@ const config: QuartzConfig = {
     },
     locale: "en-US",
     baseUrl: "notes.adenbriano.fyi",
-    ignorePatterns: ["private", "templates", ".obsidian"],
+    ignorePatterns: [
+      "private",
+      "templates",
+      ".obsidian",
+      // Patterns are case-sensitive, so the vault's folders are listed exactly
+      "**/Private/**",
+      "**/Templates/**",
+      "**/Indexes/**",
+    ],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",
