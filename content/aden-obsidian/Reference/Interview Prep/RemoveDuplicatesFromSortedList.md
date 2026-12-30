@@ -2,16 +2,10 @@
 type: problem
 title: Remove Duplicates From a Sorted List
 tags:
-  - explorerexclude
+  - leetcode
 publish: "true"
+created: 2026-01-07
 ---
-File Created: 2026-01-07 12:39  
-Last Modified: 2026-01-07 12:39
-
-Tags: [[LeetCode]]
-
----
-
 **Problem Description:** The problem is conceptually simple. Given some sorted [linked list](https://www.geeksforgeeks.org/dsa/linked-list-data-structure/) with root node `head`, remove all duplicate values and return the cut-down linked list.  
 
 The constraints are:  

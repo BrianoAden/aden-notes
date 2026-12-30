@@ -6,10 +6,8 @@ lectures:
   - "[[ELEC428_Lec1]]"
 title: Pipelining
 publish: "true"
+created: 2026-01-13
 ---
-File Created: 2026-01-13 11:48  
-Last Modified: 2026-01-13 11:48
-
 Pipelining is the concept of breaking up a process or task into multiple stages, most of which can be operated within concurrently.
 
 When a stage is freed up, the next instruction moves into it.
@@ -25,5 +23,3 @@ CPI approaches 1 as the number of instructions grows. See [[ProcessorPerformance
 Pipelining is much harder for [[CISC]] than for [[RISC]], because variable instruction lengths introduce hazards.
 
 In hardware design, pipelining is also an [[High-Level Synthesis|HLS]] optimization.
-
-# References

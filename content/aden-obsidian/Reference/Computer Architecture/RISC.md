@@ -7,10 +7,8 @@ lectures:
   - "[[ELEC428_Lec2]]"
 title: RISC
 publish: "true"
+created: 2026-01-13
 ---
-File Created: 2026-01-13 11:44  
-Last Modified: 2026-01-13 11:44
-
 A Reduced Instruction Set Computer uses a small set of simple instructions so that each can complete quickly.
 
 ## Why RISC?
@@ -24,5 +22,3 @@ A Reduced Instruction Set Computer uses a small set of simple instructions so th
 - Programs need more instructions than on [[CISC]], since each one does less.
 
 Examples: [[DLX]], [[MIPS]], [[RISCV|RISC-V]]
-
-# References

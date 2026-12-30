@@ -186,6 +186,25 @@ function renderTranscludes(
   })
 }
 
+// Links to notes that aren't published would lead to a 404, so show them as plain text
+function unlinkUnpublished(root: Root, allFiles: QuartzComponentProps["allFiles"]) {
+  const published = new Set<string>(allFiles.map((f) => f.slug!))
+  const isPage = (target: string) =>
+    published.has(target) ||
+    published.has(joinSegments(target, "index")) ||
+    target.startsWith("tags/") ||
+    /\.[a-z0-9]+$/i.test(target) ||
+    [...published].some((s) => s.startsWith(target.replace(/index$/, "").replace(/\/?$/, "/")))
+
+  visit(root, "element", (node) => {
+    const target = node.properties?.["data-slug"]
+    if (node.tagName === "a" && typeof target === "string" && !isPage(target)) {
+      node.tagName = "span"
+      node.properties = {}
+    }
+  })
+}
+
 export function renderPage(
   cfg: GlobalConfiguration,
   slug: FullSlug,
@@ -197,6 +216,7 @@ export function renderPage(
   // for the file cached in contentMap in build.ts
   const root = clone(componentData.tree) as Root
   renderTranscludes(root, cfg, slug, componentData)
+  unlinkUnpublished(root, componentData.allFiles)
 
   // set componentData.tree to the edited html that has transclusions rendered
   componentData.tree = root

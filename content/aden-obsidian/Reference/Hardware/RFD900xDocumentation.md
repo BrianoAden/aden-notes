@@ -2,13 +2,10 @@
 type: concept
 publish: "true"
 title: RFD900x Documentation
+created: 2025-10-02
+tags:
+  - robotics
 ---
-2025-10-02 17:41
-
-Status:
-
-Tags: Robotics
-
 ## What Are The RFD900x Radios?
 
 The RFD900x Radios are 900M

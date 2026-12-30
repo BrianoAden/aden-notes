@@ -3,14 +3,9 @@ type: problem
 title: Plus One
 publish: "true"
 tags: 
-- explorerexclude
+- leetcode
+created: 2026-01-04
 ---
-File Created: 2026-01-04 23:45  
-
-Tags: [[LeetCode]]
-
----
-
 **Problem Description:** You are given array of integers called `digits`, where `digits[i]` is the i-th integer of some large integer, represented in this array format. The integers in the array are arranged from most significant to least significant, in base 10. There are no leading zeros.  
 
 The goal of the problem is to add one to the large integer represented in `digits`. The constraints are:  

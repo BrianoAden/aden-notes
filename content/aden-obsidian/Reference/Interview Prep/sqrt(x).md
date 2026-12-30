@@ -2,16 +2,10 @@
 type: problem
 title: Sqrt(x)
 tags:
-  - explorerexclude
+  - leetcode
 publish: "true"
+created: 2026-01-06
 ---
-File Created: 2026-01-06 02:02  
-Last Modified: 2026-01-06 02:02
-
-Tags: [[LeetCode]]
-
----
-
 **Problem Description:** Given a non-negative integer `x`, return the `sqrt(x)`.  
 
 The constraints are:  

@@ -2,13 +2,11 @@
 type: how-to
 publish: "true"
 title: Multiple Pages in Web Development
+created: 2025-08-24
+tags:
+  - web-development
+  - react
 ---
-2025-08-24 17:12
-
-Status: 
-
-Tags: Web Development React
-
 # How to Use React JS to Create Multiple Pages
 
 This note page is meant to document how to create multiple, separate pages for any website. 

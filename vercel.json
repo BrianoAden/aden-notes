@@ -2,6 +2,26 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/Reference/Interview-Prep/LeetCode",
+      "destination": "/Reference/Interview-Prep",
+      "permanent": true
+    },
+    {
+      "source": "/Interview-Prep/LeetCode",
+      "destination": "/Reference/Interview-Prep",
+      "permanent": true
+    },
+    {
+      "source": "/6---Main-Notes/LeetCode",
+      "destination": "/Reference/Interview-Prep",
+      "permanent": true
+    },
+    {
+      "source": "/tags/explorerexclude",
+      "destination": "/tags/leetcode",
+      "permanent": true
+    },
+    {
       "source": "/indexpage",
       "destination": "/",
       "permanent": true
@@ -13,32 +33,32 @@
     },
     {
       "source": "/6---Main-Notes/Algorithms",
-      "destination": "/Reference/Interview-Prep/LeetCode",
+      "destination": "/Reference/Interview-Prep",
       "permanent": true
     },
     {
       "source": "/6---Main-Notes/Recursion",
-      "destination": "/Reference/Interview-Prep/LeetCode",
+      "destination": "/Reference/Interview-Prep",
       "permanent": true
     },
     {
       "source": "/6---Main-Notes/LinkedLists",
-      "destination": "/Reference/Interview-Prep/LeetCode",
+      "destination": "/Reference/Interview-Prep",
       "permanent": true
     },
     {
       "source": "/Interview-Prep/Algorithms",
-      "destination": "/Reference/Interview-Prep/LeetCode",
+      "destination": "/Reference/Interview-Prep",
       "permanent": true
     },
     {
       "source": "/Interview-Prep/Recursion",
-      "destination": "/Reference/Interview-Prep/LeetCode",
+      "destination": "/Reference/Interview-Prep",
       "permanent": true
     },
     {
       "source": "/Interview-Prep/LinkedLists",
-      "destination": "/Reference/Interview-Prep/LeetCode",
+      "destination": "/Reference/Interview-Prep",
       "permanent": true
     },
     {

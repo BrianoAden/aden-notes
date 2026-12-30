@@ -2,11 +2,8 @@
 type: interview-prep
 publish: "true"
 title: Hardware Interview Questions
+created: 2026-01-02
 ---
-File Created: 2026-01-02 00:46  
-Last Modified: 2026-01-02 00:46
-
-
 **AMD Interview Questions**
 1. How to search for string using Linux
 2. Set associative versus direct mapped

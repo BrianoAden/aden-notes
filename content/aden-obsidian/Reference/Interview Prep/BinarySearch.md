@@ -2,11 +2,9 @@
 type: concept
 title: Binary Search
 publish: "true"
----  
-
-File Created: 2026-01-06 11:00
-
-Binary Search is a searching algorithm applied to an ordered array of elements. The idea is that instead of iterating through, or searching the entire array for some value `x`, one might be able to take advantage of the ordered nature of the array, and split it into halves, one of which it will continue splitting, and the other which will be discarded. This occurs until we eventually converge on the value we are searching for. Note that this takes O(log N), which is faster than the the O(N) time it takes to fully search an array.  
+created: 2026-01-06
+---
+Binary Search is a searching algorithm applied to an ordered array of elements. The idea is that instead of iterating through, or searching the entire array for some value `x`, one might be able to take advantage of the ordered nature of the array, and split it into halves, one of which it will continue splitting, and the other which will be discarded. This occurs until we eventually converge on the value we are searching for. Note that this takes O(log N), which is faster than the O(N) time it takes to fully search an array.  
 
 ![[file-20260106125349484.png]] 
 
@@ -18,8 +16,8 @@ Binary Search is a searching algorithm applied to an ordered array of elements. 
 1. Divide the ordered array into halves by finding the `midpoint`.
 2. Compare `midpoint` to `x`, the value you are searching for.
 	1. If `x == midpoint`, return the index.
-	2. If `midpoint < x` continue the process on the left half.
-	3. If `midpoint > x` continue the process on the right half.
+	2. If `midpoint < x` continue the process on the right half.
+	3. If `midpoint > x` continue the process on the left half.
 3. Continue splitting until the desired value is found or the entire array is exhausted.  
 
 **Iterative Algorithm: O(Log N) Time and O(1) Space** 
@@ -53,19 +51,19 @@ Below is the recursive implementation.
 
 ```python
 def binarysearch(l, r, arr, x):
-	if (low > high):
+	if (l > r):
 		return -1
 	
-	mid = (high + low)//2
+	mid = (l + r)//2
 	
 	if (arr[mid] == x):
 		return mid
 		
 	elif (arr[mid] < x):
-		return binarysearch(l, mid + 1, arr, x)
+		return binarysearch(mid + 1, r, arr, x)
 	
 	else:
-		return binarysearch(mid - 1, h, arr, x)
+		return binarysearch(l, mid - 1, arr, x)
 ```  
 
 Thank you for reading! I hope you learned something useful![^3]  

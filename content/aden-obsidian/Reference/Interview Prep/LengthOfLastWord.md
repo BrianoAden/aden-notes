@@ -3,15 +3,9 @@ type: problem
 publish: "true"
 title: Length of Last Word
 tags: 
-- explorerexclude
+- leetcode
+created: 2026-01-03
 ---
-File Created: 2026-01-03 13:15  
-Last Modified: 2026-01-03 13:15
-
-Tags: [[LeetCode]]
-
----
-
 **Problem Description:** The problem is a fairly simple one to conceptualize. You are only required to, in a string *s* of words and spaces, return the length of the LAST word in the string. 
 
 The only real trick here is that there may be additional spaces at the end of the string, after the last word. 

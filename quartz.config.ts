@@ -26,7 +26,7 @@ const config: QuartzConfig = {
       "**/Templates/**",
       "**/Indexes/**",
     ],
-    defaultDateType: "modified",
+    defaultDateType: "created",
     theme: {
       fontOrigin: "googleFonts",
       cdnCaching: true,

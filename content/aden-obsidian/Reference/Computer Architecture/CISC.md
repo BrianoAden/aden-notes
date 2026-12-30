@@ -7,10 +7,8 @@ lectures:
   - "[[ELEC428_Lec2]]"
 title: CISC
 publish: "true"
+created: 2026-01-13
 ---
-File Created: 2026-01-13 11:44  
-Last Modified: 2026-01-13 11:44
-
 A Complex Instruction Set Computer provides instructions that each perform a more complex task, such as a string compare. It was the main school of thought before [[RISC]].
 
 ## Why CISC?
@@ -22,5 +20,3 @@ A Complex Instruction Set Computer provides instructions that each perform a mor
 - The complex instructions were hardly ever used.
 - Decoding them slowed down the entire system.
 - Variable instruction lengths make [[Pipelining|pipelining]] much more difficult. Modern processors get around this by converting instructions into micro-operations internally.
-
-# References

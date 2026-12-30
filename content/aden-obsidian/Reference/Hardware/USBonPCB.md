@@ -2,10 +2,8 @@
 type: concept
 title: Routing USB on PCB
 publish: "true"
+created: 2026-01-07
 ---
-File Created: 2026-01-07 19:30  
-Last Modified: 2026-01-07 19:30  
-
 Hello! On this page, I will discuss all of the things necessary to successfully route your [[UniversalSerialBus|USB]] port to some receiving device on any PCB you might design. The board being designed, and the one that will be referenced throughout this page, is a test board for the RFD900x 900 MHz radios.  
 
 # USB Port  

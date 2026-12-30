@@ -3,15 +3,9 @@ type: problem
 title: Add Binary
 publish: "true"
 tags: 
-- explorerexclude
+- leetcode
+created: 2026-01-05
 ---
-File Created: 2026-01-05 15:54  
-Last Modified: 2026-01-05 15:54
-
-Tags: [[LeetCode]]
-
----
-
 **Problem Description:** In this problem, you are provided with two binary strings `a` and `b`, of which you need to return the sum, also as a binary string.
 
 The constraints are:  
